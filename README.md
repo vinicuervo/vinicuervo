@@ -35,8 +35,3 @@ Estou direcionando meus estudos e projetos para o universo de **Ciência de Dado
 </p>
 
 ---
-
-
-Estou sempre aberto a conversar sobre projetos de IA, desafios de dados ou colaborações em código aberto!
-
-[![E-mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinicius.ccuervo@gmail.com)
