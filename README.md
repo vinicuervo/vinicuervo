@@ -10,7 +10,7 @@ Estou direcionando meus estudos e projetos para o universo de **Ciência de Dado
 
 - 🧠 Atualmente aprofundando conhecimentos em **Machine Learning** e modelagem matemática.
 - 💾 Praticando manipulação e análise de dados com **SQL** e **Python**.
-- 🔬 Desenvolvendo projetos acadêmicos e pessoais voltados para computação científica.
+- 🔬 Desenvolvendo projetos acadêmicos e pessoais
 
 ---
 
